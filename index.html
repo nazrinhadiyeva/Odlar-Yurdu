@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Odlar Yurdu — Azərbaycana səyahət</title>
+  <meta name="description" content="Azərbaycana səyahət bələdçisi: Bakı, Şəki, Qəbələ, Xınalıq, görməli yerlər, milli mətbəx, 7 günlük marşrut və büdcə planlayıcısı.">
+  <meta name="theme-color" content="#14110f">
+  <meta property="og:title" content="Odlar Yurdu — Azərbaycana səyahət">
+  <meta property="og:description" content="Xəzərin sahilindən Qafqaz zirvələrinə — Azərbaycanı kəşf edin.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2314110f'/%3E%3Cpath d='M16 5c3 5 7 8 7 13a7 7 0 0 1-14 0c0-3 2-5 3.5-7 .5 2.5 2 4 3.5 4.5C15 12 15 8 16 5z' fill='%23c9a46a'/%3E%3C/svg%3E">
+
+  <!-- Tema dəyişməzdən əvvəl ağ "yanıb-sönmə" olmasın deyə -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg/1920px-Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Əsas məzmuna keç</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="wrap header__inner">
+      <a href="#top" class="brand" aria-label="Odlar Yurdu — ana səhifə">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c3 5 7.5 8 7.5 13.5a7.5 7.5 0 0 1-15 0c0-3.2 2-5.4 3.6-7.4.5 2.6 2 4.2 3.6 4.7C14.6 11.5 14.8 7.5 16 4z"/></svg>
+        <span class="brand__name">Odlar Yurdu</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Əsas menyu">
+        <ul class="nav__list">
+          <li><a href="#haqqinda">Ölkə</a></li>
+          <li><a href="#istiqametler">İstiqamətlər</a></li>
+          <li><a href="#tecrubeler">Təcrübələr</a></li>
+          <li><a href="#metbex">Mətbəx</a></li>
+          <li><a href="#marsrut">Marşrut</a></li>
+          <li><a href="#elaqe">Əlaqə</a></li>
+        </ul>
+        <a href="#planlayici" class="btn btn--light nav__cta">Səyahəti planla</a>
+      </nav>
+
+      <div class="header__tools">
+        <button class="tool" id="theme-toggle" type="button" aria-label="Qaranlıq rejim" aria-pressed="false">
+          <svg class="ico-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+          <svg class="ico-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+        </button>
+        <button class="tool burger" id="burger" type="button" aria-label="Menyunu aç" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg/1920px-Panorama_of_night_Baku%2C_Azerbaijan_IMG_9682.jpg" alt="" fetchpriority="high">
+      </div>
+      <div class="wrap hero__content">
+        <p class="kicker kicker--light">Xəzərin sahili · Qafqazın qapısı</p>
+        <h1 id="hero-title" class="hero__title">
+          <span class="line"><span>Azərbaycan</span></span>
+          <span class="line"><em>odlar yurdu</em></span>
+        </h1>
+        <p class="hero__lead">Min illik qala divarlarından alovlu göydələnlərə, qarlı zirvələrdən subtropik meşələrə qədər — doqquz iqlim qurşağını bir səyahətə sığdıran ölkə.</p>
+        <div class="hero__actions">
+          <a href="#istiqametler" class="btn btn--accent">İstiqamətləri kəşf et</a>
+          <a href="#marsrut" class="btn btn--outline-light">7 günlük marşrut</a>
+        </div>
+      </div>
+
+      <div class="wrap hero__bottom">
+        <dl class="hero__facts">
+          <div><dt><span data-count="9">9</span><small>/11</small></dt><dd>iqlim qurşağı</dd></div>
+          <div><dt><span data-count="5">5</span></dt><dd>UNESCO Dünya İrsi obyekti</dd></div>
+          <div><dt><span data-count="4466">4466</span><small>m</small></dt><dd>Bazardüzü zirvəsi</dd></div>
+        </dl>
+        <a href="#haqqinda" class="scroll-cue" aria-label="Aşağı sürüşdür"><span></span></a>
+      </div>
+      <p class="hero__credit">Foto: Bakının gecə panoraması</p>
+    </section>
+
+    <!-- ================= 01 ÖLKƏ ================= -->
+    <section class="section intro" id="haqqinda" aria-labelledby="intro-title">
+      <div class="wrap intro__grid">
+        <div class="intro__text">
+          <p class="kicker" data-reveal><span class="num">01</span> Ölkə haqqında</p>
+          <h2 id="intro-title" class="display" data-reveal>Şərqlə Qərbin, keçmişlə gələcəyin <em>kəsişdiyi</em> yer</h2>
+          <p class="body-lg" data-reveal>Azərbaycan Böyük İpək Yolunun üzərində yerləşir. Burada karvansaralar, zəncirli qalalar və Zaha Hadidin dalğavari binaları eyni mənzərənin bir hissəsidir. Ölkənin adı təbii qazın yer səthinə çıxaraq əsrlərlə yanmasından gələn “odlar yurdu” ifadəsi ilə bağlıdır.</p>
+
+          <ul class="facts" data-reveal>
+            <li><span>Paytaxt</span><strong>Bakı</strong></li>
+            <li><span>Valyuta</span><strong>Manat (₼, AZN)</strong></li>
+            <li><span>Dil</span><strong>Azərbaycan dili</strong></li>
+            <li><span>Saat qurşağı</span><strong>UTC+4</strong></li>
+          </ul>
+        </div>
+
+        <div class="intro__media">
+          <figure class="frame frame--tall" data-reveal>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Baku_panorama_-_March_2012.jpg/960px-Baku_panorama_-_March_2012.jpg" alt="Gündüz Bakı şəhərinin və Bakı buxtasının panoramik görünüşü" loading="lazy" decoding="async">
+            <figcaption>Bakı buxtası</figcaption>
+          </figure>
+          <figure class="frame frame--small" data-reveal>
+            <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Azerbaijani_carpets_in_Museum_of_Azerbaijani_carpet_2.JPG/960px-Azerbaijani_carpets_in_Museum_of_Azerbaijani_carpet_2.JPG" alt="Azərbaycan Milli Xalça Muzeyində nümayiş olunan əl toxuması xalçalar" loading="lazy" decoding="async">
+            <figcaption>Xalça sənəti — UNESCO irsi</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="wrap pillars">
+        <article class="pillar" data-reveal>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34h28M9 34V18M31 34V18M15 34V22M25 34V22M5 18 20 7l15 11z"/></svg>
+          <h3>Tarix</h3>
+          <p>Qobustanın daş dövrü təsvirlərindən orta əsr Şirvanşahlar sarayına qədər.</p>
+        </article>
+        <article class="pillar" data-reveal>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M3 33 15 13l7 11 5-7 10 16z"/><path d="M12 18l3-5 3 5"/></svg>
+          <h3>Təbiət</h3>
+          <p>Böyük Qafqaz, Xəzər sahili, palçıq vulkanları və relikt Hirkan meşələri.</p>
+        </article>
+        <article class="pillar" data-reveal>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 21h28a14 14 0 0 1-28 0zM12 35h16M20 6v8M14 9v5M26 9v5"/></svg>
+          <h3>Mətbəx</h3>
+          <p>Dolma, qutab, onlarla plov növü və armudu stəkanda süzülən çay.</p>
+        </article>
+        <article class="pillar" data-reveal>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 30V9l18-4v21"/><circle cx="10" cy="30" r="4"/><circle cx="28" cy="26" r="4"/></svg>
+          <h3>Mədəniyyət</h3>
+          <p>Muğam, aşıq sənəti, Novruz bayramı və məşhur qonaqpərvərlik.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 02 İSTİQAMƏTLƏR ================= -->
+    <section class="section section--dark" id="istiqametler" aria-labelledby="dest-title">
+      <div class="wrap section__head section__head--split">
+        <div>
+          <p class="kicker kicker--light" data-reveal><span class="num">02</span> İstiqamətlər</p>
+          <h2 id="dest-title" class="display" data-reveal>Altı yer, altı <em>fərqli</em> Azərbaycan</h2>
+        </div>
+        <div class="slider-nav" data-reveal>
+          <button class="round-btn" type="button" id="dest-prev" aria-label="Əvvəlki istiqamət">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="round-btn" type="button" id="dest-next" aria-label="Növbəti istiqamət">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="slider" id="dest-track" tabindex="0" aria-label="İstiqamətlər — sürüşdürün" role="region">
+        <article class="dest">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Torre_de_la_Doncella%2C_Baku%2C_Azerbaiy%C3%A1n%2C_2016-09-26%2C_DD_212-214_HDR.jpg/960px-Torre_de_la_Doncella%2C_Baku%2C_Azerbaiy%C3%A1n%2C_2016-09-26%2C_DD_212-214_HDR.jpg" alt="Axşam işıqlarında Qız qalası və İçərişəhərin qala divarları" loading="lazy" decoding="async">
+          <div class="dest__body">
+            <span class="dest__index">01 / 06</span>
+            <p class="dest__region">Abşeron</p>
+            <h3>Bakı</h3>
+            <p>UNESCO irsi olan İçərişəhər, Qız qalası və XXI əsrin cəsarətli memarlığı bir şəhərdə.</p>
+          </div>
+        </article>
+        <article class="dest">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Facade_of_Xan_Sarayi_Palace_-_Sheki_-_Azerbaijan_-_01_%2818078187058%29.jpg/960px-Facade_of_Xan_Sarayi_Palace_-_Sheki_-_Azerbaijan_-_01_%2818078187058%29.jpg" alt="Şəki Xan sarayının naxışlı fasadı və şəbəkə pəncərələri" loading="lazy" decoding="async">
+          <div class="dest__body">
+            <span class="dest__index">02 / 06</span>
+            <p class="dest__region">Şəki-Zaqatala</p>
+            <h3>Şəki</h3>
+            <p>Mismarsız tikilmiş Xan sarayı, İpək yolu karvansaraları və məşhur Şəki halvası.</p>
+          </div>
+        </article>
+        <article class="dest">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Qabala_Nohur_lake%2C_e-citizen.JPG/960px-Qabala_Nohur_lake%2C_e-citizen.JPG" alt="Meşə ilə əhatə olunmuş Nohur gölü, Qəbələ" loading="lazy" decoding="async">
+          <div class="dest__body">
+            <span class="dest__index">03 / 06</span>
+            <p class="dest__region">Böyük Qafqazın ətəyi</p>
+            <h3>Qəbələ</h3>
+            <p>Nohur gölü, Tufandağ kanat yolu, Yeddi Gözəl şəlaləsi və meyvə bağları.</p>
+          </div>
+        </article>
+        <article class="dest">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Khinalig_village.jpg/960px-Khinalig_village.jpg" alt="Yaşıl dağ yamacında daş evlərdən ibarət Xınalıq kəndi" loading="lazy" decoding="async">
+          <div class="dest__body">
+            <span class="dest__index">04 / 06</span>
+            <p class="dest__region">Quba</p>
+            <h3>Xınalıq</h3>
+            <p>Təxminən 2300 metr yüksəklikdə, öz dili olan qədim dağ kəndi — UNESCO irsi.</p>
+          </div>
+        </article>
+        <article class="dest">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Goygol_lake_in_Azerbaijan.jpg/960px-Goygol_lake_in_Azerbaijan.jpg" alt="Meşəli dağlar arasında Göygöl" loading="lazy" decoding="async">
+          <div class="dest__body">
+            <span class="dest__index">05 / 06</span>
+            <p class="dest__region">Gəncə yaxınlığı</p>
+            <h3>Göygöl</h3>
+            <p>1139-cu il zəlzələsində Kəpəz dağının uçqunu ilə yaranmış zümrüd rəngli göl.</p>
+          </div>
+        </article>
+        <article class="dest">
+          <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Village_of_Laza_-_Caucasus_Mountains_-_Azerbaijan_-_24_%2818029854098%29.jpg/960px-Village_of_Laza_-_Caucasus_Mountains_-_Azerbaijan_-_24_%2818029854098%29.jpg" alt="Qayalı dağların ətəyində yerləşən Laza kəndi" loading="lazy" decoding="async">
+          <div class="dest__body">
+            <span class="dest__index">06 / 06</span>
+            <p class="dest__region">Qusar</p>
+            <h3>Laza</h3>
+            <p>Şahdağın ətəyində şəlalələr, yay otlaqları və dağ yürüşü marşrutları.</p>
+          </div>
+        </article>
+      </div>
+      <div class="wrap">
+        <div class="slider-progress" aria-hidden="true"><span id="dest-bar"></span></div>
+      </div>
+    </section>
+
+    <!-- ================= 03 TƏCRÜBƏLƏR ================= -->
+    <section class="section" id="tecrubeler" aria-labelledby="exp-title">
+      <div class="wrap section__head section__head--split">
+        <div>
+          <p class="kicker" data-reveal><span class="num">03</span> Təcrübələr</p>
+          <h2 id="exp-title" class="display" data-reveal>Mütləq görməli <em>yerlər</em></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Kateqoriyaya görə süz" data-reveal>
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Hamısı</button>
+          <button type="button" class="filter" data-filter="tarix" aria-pressed="false">Tarix</button>
+          <button type="button" class="filter" data-filter="tebiet" aria-pressed="false">Təbiət</button>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="bento" id="bento">
+          <li class="tile tile--a" data-cat="tarix">
+            <button type="button" class="tile__btn" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Petroglyphs_in_Gobustan_07.jpg/1920px-Petroglyphs_in_Gobustan_07.jpg" data-title="Qobustan petroqlifləri" data-text="6000-dən çox qayaüstü təsvir: ovçular, rəqs edən insanlar, qayıqlar. 2007-ci ildən UNESCO Dünya İrsi.">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Petroglyphs_in_Gobustan_07.jpg/960px-Petroglyphs_in_Gobustan_07.jpg" alt="Qobustan qayalarında qədim insan təsvirləri" loading="lazy" decoding="async">
+              <span class="tile__cap"><small>Tarix · Bakıdan 60 km</small><strong>Qobustan petroqlifləri</strong></span>
+            </button>
+          </li>
+          <li class="tile" data-cat="tebiet">
+            <button type="button" class="tile__btn" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gobustan_mud_volcanoes_01.jpg/1920px-Gobustan_mud_volcanoes_01.jpg" data-title="Palçıq vulkanları" data-text="Dünyadakı palçıq vulkanlarının təxminən yarısı Azərbaycandadır. Qobustan yaxınlığındakı vulkanlar soyuq palçıq püskürür.">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Gobustan_mud_volcanoes_01.jpg/960px-Gobustan_mud_volcanoes_01.jpg" alt="Qobustanda boz palçıq vulkanının təpəsi" loading="lazy" decoding="async">
+              <span class="tile__cap"><small>Təbiət · Qobustan</small><strong>Palçıq vulkanları</strong></span>
+            </button>
+          </li>
+          <li class="tile" data-cat="tebiet">
+            <button type="button" class="tile__btn" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yanar_Dagh.JPG/1920px-Yanar_Dagh.JPG" data-title="Yanardağ" data-text="Təpənin ətəyində yerdən çıxan təbii qaz fasiləsiz yanır — yağış və qar belə alovu söndürmür. Axşam saatlarında daha təsirlidir.">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Yanar_Dagh.JPG/960px-Yanar_Dagh.JPG" alt="Gecə Yanardağın təpə ətəyində yanan təbii alov" loading="lazy" decoding="async">
+              <span class="tile__cap"><small>Təbiət · Abşeron</small><strong>Yanardağ</strong></span>
+            </button>
+          </li>
+          <li class="tile tile--wide" data-cat="tarix">
+            <button type="button" class="tile__btn" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Palace_of_Shirvanshahs_common.JPG/1920px-Palace_of_Shirvanshahs_common.JPG" data-title="Şirvanşahlar sarayı" data-text="XV əsr Şirvan memarlıq məktəbinin incisi. Saray kompleksi İçərişəhər və Qız qalası ilə birlikdə 2000-ci ildə UNESCO siyahısına daxil edilib.">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Palace_of_Shirvanshahs_common.JPG/960px-Palace_of_Shirvanshahs_common.JPG" alt="Şirvanşahlar sarayının daş binaları və minarəsi" loading="lazy" decoding="async">
+              <span class="tile__cap"><small>Tarix · İçərişəhər</small><strong>Şirvanşahlar sarayı</strong></span>
+            </button>
+          </li>
+          <li class="tile" data-cat="tarix">
+            <button type="button" class="tile__btn" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sheki_Upper_Caravanserai_004_3931.jpg/1920px-Sheki_Upper_Caravanserai_004_3931.jpg" data-title="Şəki karvansarası" data-text="İpək yolu tacirlərinin dayanacağı olmuş karvansara bu gün də qonaq qəbul edir — tarixi otaqlarda gecələmək mümkündür.">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sheki_Upper_Caravanserai_004_3931.jpg/960px-Sheki_Upper_Caravanserai_004_3931.jpg" alt="Şəki karvansarasının iki mərtəbəli tağlı həyəti" loading="lazy" decoding="async">
+              <span class="tile__cap"><small>Tarix · Şəki</small><strong>Karvansara</strong></span>
+            </button>
+          </li>
+          <li class="tile" data-cat="tarix">
+            <button type="button" class="tile__btn" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Old_City_%28Baku%29.JPG/1920px-Old_City_%28Baku%29.JPG" data-title="İçərişəhər küçələri" data-text="Dar daş küçələr, sənətkar emalatxanaları və kiçik çayxanalar. Səhər tezdən gəzmək ən gözəl təcrübədir.">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Old_City_%28Baku%29.JPG/960px-Old_City_%28Baku%29.JPG" alt="İçərişəhərdə ağaclarla əhatə olunmuş daş döşəmeli küçə" loading="lazy" decoding="async">
+              <span class="tile__cap"><small>Tarix · Bakı</small><strong>İçərişəhər</strong></span>
+            </button>
+          </li>
+          <li class="tile tile--wide" data-cat="tebiet">
+            <button type="button" class="tile__btn" data-full="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tufandag_in_Azerbaijan.jpg/1920px-Tufandag_in_Azerbaijan.jpg" data-title="Tufandağ" data-text="Qəbələdəki dağ-xizək kurortu: qışda xizək, yayda kanat yolu ilə zirvəyə qalxış və dağ yürüşləri.">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tufandag_in_Azerbaijan.jpg/960px-Tufandag_in_Azerbaijan.jpg" alt="Payız meşələri və arxada qayalı Tufandağ zirvəsi" loading="lazy" decoding="async">
+              <span class="tile__cap"><small>Təbiət · Qəbələ</small><strong>Tufandağ</strong></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= SİTAT ZOLAĞI ================= -->
+    <section class="band" aria-label="Böyük Qafqaz">
+      <div class="band__media" aria-hidden="true">
+        <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Bazarduzu_robl.JPG/1920px-Bazarduzu_robl.JPG" alt="" loading="lazy" decoding="async" data-parallax>
+      </div>
+      <div class="wrap band__content">
+        <p class="band__quote" data-reveal>“Səhər Xəzərdə üzüb, axşam Qafqazda qarın üstündə gəzə biləcəyiniz ölkə.”</p>
+        <p class="band__sub" data-reveal>Bazardüzü — 4466 m, ölkənin ən yüksək zirvəsi</p>
+      </div>
+    </section>
+
+    <!-- ================= 04 MƏTBƏX ================= -->
+    <section class="section section--tint" id="metbex" aria-labelledby="food-title">
+      <div class="wrap food">
+        <div class="food__text">
+          <p class="kicker" data-reveal><span class="num">04</span> Mətbəx</p>
+          <h2 id="food-title" class="display" data-reveal>Süfrə — <em>qonaqpərvərliyin</em> dilidir</h2>
+          <p class="body-lg" data-reveal>Azərbaycan mətbəxi dağ otlarının, Xəzər balığının və bağ meyvələrinin ləzzətini birləşdirir. Bir yeməyi seçin:</p>
+
+          <div class="dishes" role="tablist" aria-label="Milli yeməklər" data-reveal>
+            <button class="dish" role="tab" id="dish-1" aria-controls="dish-panel" aria-selected="true" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Azerbaijan_dolma_ubergine_pepper.jpg/960px-Azerbaijan_dolma_ubergine_pepper.jpg" data-alt="Badımcan və bibər dolması, pomidor və göyərti ilə" data-text="Bibər, badımcan və pomidorun içinə ədviyyatlı qiymə doldurulur. Dolma hazırlama ənənəsi 2017-ci ildə UNESCO-nun qeyri-maddi irs siyahısına daxil edilib.">
+              <span class="dish__no">01</span><span class="dish__name">Dolma</span><span class="dish__tag">UNESCO irsi</span>
+            </button>
+            <button class="dish" role="tab" id="dish-2" aria-controls="dish-panel" aria-selected="false" tabindex="-1" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Azerbaijani_national_dish_Qutab.jpg/960px-Azerbaijani_national_dish_Qutab.jpg" data-alt="Boşqabda qızardılmış qutab" data-text="Nazik xəmirə göyərti, ət və ya balqabaq qoyulur, sacda bişirilir. Üzərinə sumax səpilərək qatıqla süfrəyə verilir.">
+              <span class="dish__no">02</span><span class="dish__name">Qutab</span><span class="dish__tag">Sacda bişir</span>
+            </button>
+            <button class="dish" role="tab" id="dish-3" aria-controls="dish-panel" aria-selected="false" tabindex="-1" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Tea_in_Azerbaijani_national_Armudu_glass.jpg/960px-Tea_in_Azerbaijani_national_Armudu_glass.jpg" data-alt="Armudu stəkanda çay və şirniyyat" data-text="Çay hər görüşün başlanğıcıdır. Armudu stəkanda, mürəbbə, limon və ya qənd ilə içilir. Lənkəran bölgəsi ölkənin çay plantasiyaları ilə tanınır.">
+              <span class="dish__no">03</span><span class="dish__name">Armudu çay</span><span class="dish__tag">Hər süfrədə</span>
+            </button>
+            <button class="dish" role="tab" id="dish-4" aria-controls="dish-panel" aria-selected="false" tabindex="-1" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Pomegranate03_edit.jpg/960px-Pomegranate03_edit.jpg" data-alt="Yarıya bölünmüş nar və dənələri" data-text="Nar Azərbaycanın simvollarındandır. Hər payız Göyçayda Nar bayramı keçirilir, narşərab sousu isə balıq və ət yeməklərinin ayrılmaz tərkibidir.">
+              <span class="dish__no">04</span><span class="dish__name">Nar</span><span class="dish__tag">Göyçay</span>
+            </button>
+          </div>
+        </div>
+
+        <figure class="food__media" id="dish-panel" role="tabpanel" aria-labelledby="dish-1" data-reveal>
+          <img id="dish-img" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Azerbaijan_dolma_ubergine_pepper.jpg/960px-Azerbaijan_dolma_ubergine_pepper.jpg" alt="Badımcan və bibər dolması, pomidor və göyərti ilə" loading="lazy" decoding="async">
+          <figcaption id="dish-text">Bibər, badımcan və pomidorun içinə ədviyyatlı qiymə doldurulur. Dolma hazırlama ənənəsi 2017-ci ildə UNESCO-nun qeyri-maddi irs siyahısına daxil edilib.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= 05 MARŞRUT ================= -->
+    <section class="section" id="marsrut" aria-labelledby="route-title">
+      <div class="wrap route">
+        <header class="route__head">
+          <p class="kicker" data-reveal><span class="num">05</span> Marşrut</p>
+          <h2 id="route-title" class="display" data-reveal>Yeddi gündə <em>Azərbaycan</em></h2>
+          <p class="body-lg" data-reveal>İlk səfər üçün tövsiyə etdiyimiz balanslı marşrut: şəhər, tarix və dağlar.</p>
+          <a href="#planlayici" class="btn btn--dark" data-reveal>Büdcəni hesabla</a>
+        </header>
+
+        <ol class="timeline">
+          <li data-reveal><span class="timeline__day">1–2</span><div><h3>Bakı</h3><p>İçərişəhər, Qız qalası, Şirvanşahlar sarayı, bulvar və axşam Dağüstü parkdan Alov qüllələrinin mənzərəsi.</p></div></li>
+          <li data-reveal><span class="timeline__day">3</span><div><h3>Qobustan və Abşeron</h3><p>Petroqliflər və palçıq vulkanları, günortadan sonra Atəşgah məbədi, gün batımında Yanardağ.</p></div></li>
+          <li data-reveal><span class="timeline__day">4</span><div><h3>Şamaxı → Şəki</h3><p>Yolüstü Cümə məscidi və Diri Baba türbəsi. Axşam Şəkidə, karvansarada gecələmə.</p></div></li>
+          <li data-reveal><span class="timeline__day">5</span><div><h3>Şəki</h3><p>Xan sarayı, Kiş kəndindəki qədim alban məbədi, ustaların yanında şəbəkə sənəti və piti dadmaq.</p></div></li>
+          <li data-reveal><span class="timeline__day">6</span><div><h3>Qəbələ</h3><p>Nohur gölü, Tufandağ kanat yolu və Yeddi Gözəl şəlaləsi.</p></div></li>
+          <li data-reveal><span class="timeline__day">7</span><div><h3>Bakıya qayıdış</h3><p>Yolda İsmayıllı meşələri, axşam Bakıda vida şam yeməyi və muğam gecəsi.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 06 PLANLAYICI ================= -->
+    <section class="section section--dark" id="planlayici" aria-labelledby="plan-title">
+      <div class="wrap planner-wrap">
+        <div class="planner-intro">
+          <p class="kicker kicker--light" data-reveal><span class="num">06</span> Büdcə planlayıcısı</p>
+          <h2 id="plan-title" class="display" data-reveal>Səyahətiniz <em>nə qədər</em> başa gələcək?</h2>
+          <p class="body-lg" data-reveal>Parametrləri seçin — təxmini xərc dərhal hesablanır. Rəqəmlərə yaşayış, qidalanma və yerli nəqliyyat daxildir; aviabilet daxil deyil.</p>
+        </div>
+
+        <form class="planner" id="planner" data-reveal>
+          <div class="pfield">
+            <div class="pfield__row">
+              <label for="days">Müddət</label>
+              <output id="days-out" for="days">7 gün</output>
+            </div>
+            <input type="range" id="days" min="1" max="21" value="7">
+          </div>
+
+          <div class="pfield">
+            <div class="pfield__row">
+              <label for="people">Səyahətçi sayı</label>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label="Azalt">−</button>
+                <input type="number" id="people" min="1" max="20" value="2" inputmode="numeric">
+                <button type="button" data-step="1" aria-label="Artır">+</button>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="pfield">
+            <legend>Üslub</legend>
+            <div class="seg">
+              <label><input type="radio" name="style" value="50"><span><b>Sadə</b><small>Hostel, yerli kafe</small></span></label>
+              <label><input type="radio" name="style" value="130" checked><span><b>Komfort</b><small>4★ otel, restoran</small></span></label>
+              <label><input type="radio" name="style" value="340"><span><b>Premium</b><small>5★ otel, transfer</small></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="pfield">
+            <legend>Əlavə turlar</legend>
+            <label class="opt"><input type="checkbox" value="70" data-per="person"><span>Qobustan və palçıq vulkanları</span><em>70 ₼ / nəfər</em></label>
+            <label class="opt"><input type="checkbox" value="95" data-per="person"><span>Şahdağda xizək günü</span><em>95 ₼ / nəfər</em></label>
+            <label class="opt"><input type="checkbox" value="180" data-per="group"><span>Şəki–Qəbələ sürücülü avtomobil</span><em>180 ₼ / qrup</em></label>
+          </fieldset>
+
+          <div class="total" aria-live="polite">
+            <div>
+              <span class="total__label">Təxmini ümumi xərc</span>
+              <strong class="total__value" id="total">0 ₼</strong>
+            </div>
+            <div class="total__side">
+              <span id="total-usd">≈ $0</span>
+              <span id="total-pp">0 ₼ / nəfər</span>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= MÖVSÜMLƏR ================= -->
+    <section class="section section--tight" aria-labelledby="season-title">
+      <div class="wrap">
+        <h2 id="season-title" class="visually-hidden">Nə vaxt getməli</h2>
+        <ul class="seasons">
+          <li data-reveal><span>Mart – May</span><h3>Yaz</h3><p>Novruz bayramı, çiçəklənən bağlar, gəzinti üçün ideal hava.</p></li>
+          <li data-reveal><span>İyun – Avqust</span><h3>Yay</h3><p>Xəzər çimərlikləri və sərin dağ kəndləri.</p></li>
+          <li data-reveal><span>Sentyabr – Noyabr</span><h3>Payız</h3><p>Nar bayramı, qızılı meşələr, mülayim temperatur.</p></li>
+          <li data-reveal><span>Dekabr – Mart</span><h3>Qış</h3><p>Şahdağ və Tufandağda xizək mövsümü.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 07 ƏLAQƏ ================= -->
+    <section class="section section--tint" id="elaqe" aria-labelledby="contact-title">
+      <div class="wrap contact">
+        <div class="contact__info">
+          <p class="kicker" data-reveal><span class="num">07</span> Əlaqə</p>
+          <h2 id="contact-title" class="display" data-reveal>Səyahətinizi <em>birlikdə</em> quraq</h2>
+          <p class="body-lg" data-reveal>Maraqlarınızı yazın — sizə uyğun fərdi marşrut təklif edək.</p>
+
+          <div class="faq" data-reveal>
+            <details>
+              <summary>Viza lazımdırmı?</summary>
+              <p>Bir çox ölkənin vətəndaşları ASAN e-viza portalı vasitəsilə onlayn viza ala bilər, bəzi ölkələr üçün isə viza tələb olunmur. Səfərdən əvvəl rəsmi mənbəni yoxlayın.</p>
+            </details>
+            <details>
+              <summary>Ölkə daxilində necə gəzmək olar?</summary>
+              <p>Bakıda metro və avtobuslar BakıKart ilə işləyir. Regionlara qatar, şəhərlərarası avtobus və ya taksi ilə getmək mümkündür.</p>
+            </details>
+            <details>
+              <summary>Neçə gün kifayətdir?</summary>
+              <p>Bakı üçün 2–3 gün, regionlarla birlikdə isə 7–10 gün tövsiyə olunur.</p>
+            </details>
+          </div>
+        </div>
+
+        <form class="form" id="contact-form" novalidate data-reveal>
+          <div class="form__row">
+            <div class="ffield">
+              <input id="name" name="name" type="text" autocomplete="name" placeholder=" " required minlength="2">
+              <label for="name">Ad, soyad</label>
+              <p class="ffield__err" id="name-error"></p>
+            </div>
+            <div class="ffield">
+              <input id="email" name="email" type="email" autocomplete="email" placeholder=" " required>
+              <label for="email">E-poçt</label>
+              <p class="ffield__err" id="email-error"></p>
+            </div>
+          </div>
+          <div class="ffield ffield--select">
+            <select id="interest" name="interest" required>
+              <option value="" disabled selected hidden></option>
+              <option>Tarix və mədəniyyət</option>
+              <option>Təbiət və dağlar</option>
+              <option>Qastronomiya</option>
+              <option>Ailəvi istirahət</option>
+            </select>
+            <label for="interest">Maraq dairəsi</label>
+            <p class="ffield__err" id="interest-error"></p>
+          </div>
+          <div class="ffield">
+            <textarea id="message" name="message" rows="4" placeholder=" " required minlength="10" maxlength="500"></textarea>
+            <label for="message">Mesajınız</label>
+            <p class="ffield__meta"><span id="char-count">0</span> / 500</p>
+            <p class="ffield__err" id="message-error"></p>
+          </div>
+          <button class="btn btn--dark btn--block" type="submit">
+            <span>Sorğu göndər</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="form__ok" id="form-ok" role="status" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="wrap">
+      <p class="footer__big" aria-hidden="true">Odlar Yurdu</p>
+      <div class="footer__grid">
+        <div>
+          <p class="footer__lead">Azərbaycanı kəşf etmək istəyənlər üçün müstəqil səyahət bələdçisi.</p>
+        </div>
+        <nav aria-label="Alt menyu">
+          <h3>Bölmələr</h3>
+          <ul>
+            <li><a href="#istiqametler">İstiqamətlər</a></li>
+            <li><a href="#tecrubeler">Təcrübələr</a></li>
+            <li><a href="#metbex">Mətbəx</a></li>
+            <li><a href="#marsrut">Marşrut</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3>Faydalı</h3>
+          <ul>
+            <li>Ölkə kodu: +994</li>
+            <li>Təcili yardım: 112</li>
+            <li>Valyuta: AZN (₼)</li>
+          </ul>
+        </div>
+      </div>
+
+      <details class="credits">
+        <summary>Foto müəllifləri və lisenziyalar</summary>
+        <p>Bütün fotolar Wikimedia Commons-dan götürülüb və göstərilən lisenziyalar əsasında istifadə olunur.</p>
+        <ul>
+          <li>Bakının gecə panoraması — AlixSaz, CC BY-SA 4.0</li>
+          <li>Bakı panoraması — Frode H. Korneliussen, CC BY-SA 4.0</li>
+          <li>Xalça Muzeyi — Interfase, CC BY-SA 4.0</li>
+          <li>Qız qalası — Diego Delso, CC BY-SA 4.0</li>
+          <li>Şəki Xan sarayı — Adam Jones, CC BY-SA 2.0</li>
+          <li>Nohur gölü — Moonsun1981, CC BY-SA 3.0</li>
+          <li>Xınalıq — Nizinuri, CC BY-SA 4.0</li>
+          <li>Göygöl — Asif Masimov, CC BY-SA 4.0</li>
+          <li>Laza — Adam Jones, CC BY-SA 2.0</li>
+          <li>Qobustan petroqlifləri — Aleksander Dragnes, CC BY 2.0</li>
+          <li>Palçıq vulkanları — Bernard Gagnon, CC BY 4.0</li>
+          <li>Yanardağ — Frokor, CC BY-SA 3.0</li>
+          <li>Şirvanşahlar sarayı — Urek Meniashvili, CC BY-SA 3.0</li>
+          <li>Şəki karvansarası — Ludvig14, CC BY-SA 4.0</li>
+          <li>İçərişəhər — MrArifnajafov, CC BY-SA 3.0</li>
+          <li>Tufandağ — Asif Masimov, CC BY-SA 4.0</li>
+          <li>Bazardüzü — Freieck, CC BY-SA 3.0</li>
+          <li>Dolma — Irada, CC BY 3.0</li>
+          <li>Qutab, armudu çay — Interfase, CC BY-SA 4.0 / 3.0</li>
+          <li>Nar — Fir0002, GFDL 1.2</li>
+        </ul>
+      </details>
+
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> Odlar Yurdu. Təhsil layihəsi.</p>
+        <a href="#top" class="to-top-link">Yuxarı qayıt ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-title">
+    <figure class="lightbox__fig">
+      <img id="lb-img" src="data:," alt="">
+      <figcaption>
+        <span class="lightbox__count" id="lb-count"></span>
+        <h3 id="lb-title"></h3>
+        <p id="lb-text"></p>
+      </figcaption>
+    </figure>
+    <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Bağla">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" type="button" id="lb-prev" aria-label="Əvvəlki şəkil">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <button class="lb-btn lb-next" type="button" id="lb-next" aria-label="Növbəti şəkil">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
